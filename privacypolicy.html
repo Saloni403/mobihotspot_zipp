@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobiHotspot</title>
+    <link rel="icon" type="image/png" href="web/mhsimages/mobihotspotlogo.png">
+    <!-- aos animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- slick  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css"
+        integrity="sha512-yHknP1/AwR+yx26cB1y0cjvQUMvEa2PFzt1c9LlS4pRQ5NOTZFWbhBig+X9G9eYW/8m0/4OXNx8pxJ6z57x0dw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css"
+        integrity="sha512-17EgCFERpgZKcm0j0fEq1YCJuyAWdz9KUtv1EjVuaOz8pDnh/0nZxmU6BBXwaaxqoi9PQXnRWqlcDB027hgv9A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="web/css/style.css">
+</head>
+
+<body>
+
+       <!-- top nav bar -->
+    <section class=" topnav py-3 d-lg-block d-none">
+        <div class="container">
+            <div class="row d-flex align-items-center justify-content-between">
+                <div class="col-5">
+                    <div class="d-flex align-items-center ">
+                        <p class="borderright pe-3"><i class="fa-solid fa-location-dot"></i> Delhi</p>
+                        <p class="ps-3 borderleft">Nehru Place</p>
+                    </div>
+                </div>
+                <div class="col-7">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <p class="pe-3 borderright clickable" onclick="location.href='mailto:connect@mobihotspot.com'"><i class="fa-solid fa-envelope"></i> connect@mobihotspot.com</p>
+                        <p class="ps-3 borderleft clickable" onclick="location.href='tel:+919599668020'"><i class="fa-solid fa-phone"></i> +91-95996 68020</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- nav bar -->
+    <section class="mainnavbar py-sm-3 py-2">
+        <div class="container">
+            <div class="row d-flex align-items-center justify-content-between">
+                <div class="col-lg-2 col-sm-4 col-6">
+                    <img onclick="location.href='index.html'" src="web//mhsimages/mobihotspotlogo.png" class="img-fluid clickable" alt="">
+                </div>
+                <div class="col-8 d-lg-block d-none">
+                    <ul class="d-flex align-items-center justify-content-evenly">
+                         <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="quote.html">Get Quote</a></li>
+                         <!-- <li><a href="">Our Training</a></li> -->
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-6 text-end ">
+                    <i class="menubar fa-solid fa-bars-staggered me-3  d-lg-none"></i>
+                    <a href="contact.html" class="btn btncsscolor">Contact</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu d-lg-none">
+        <div>
+            <i class="fa-solid fa-xmark closing"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="quote.html">Get Quote</a></li>
+                <!-- <li><a href="">Our Training</a></li> -->
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </section>
+    <!-- social media icons -->
+    <div class="icons">
+        <div class="Wicon" onclick="location.href='//wa.me/+919599668020'">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Whatsapp</span>
+        </div>
+        <div class="Cicon" onclick="location.href='tel:+919599668020'">
+            <i class="fa-solid fa-phone"></i>
+            <span>Call</span>
+        </div>
+    </div>
+
+    <!-- banner -->
+    <section class="topbanner overflow-hidden">
+        <div class="topbannerdiv">
+            <div data-aos="zoom-in">
+
+                <h1>Privacy Policy</h1>
+                <p>Reliable Phone Repair Services, Guaranteed to Meet Expectations</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- T&C -->
+    <section class="tc my-5">
+        <div class="container">
+            <div class="row gy-3">
+                <div class="col-12">
+                    <h1>Privacy Policy</h1>
+                    <p>At MobiHotspot, your privacy is important to us. This Privacy Policy outlines how we collect, use, and protect your personal information when you visit our website or use our mobile repair services.</p>
+                </div>
+                <div class="col-12">
+                    <h2>1. Information We Collect</h2>
+                    <p>We may collect the following types of personal information from you:</p>
+                    <ul>
+                        <li>Contact Information: Name, phone number, email address, physical address</li>
+                        <li>Device Information: Brand, model, serial number, and issues reported</li>
+                        <li>Payment Details: Mode of payment (no card or bank data is stored)</li>
+                        <li>Service History: Records of past repairs, invoices, and communication</li>
+                        <li>Website Usage Data: IP address, browser type, pages visited, time spent</li>
+                    </ul>
+                </div>
+                <div class="col-12">
+                    <h2>2. How We Use Your Information</h2>
+                    <p>We collect your information to:</p>
+                    <ul>
+                        <li>Provide and manage repair services</li>
+                        <li>Contact you for updates, confirmations, or delivery arrangements
+                                <li>Send you service-related notifications</li>
+                                <li>Maintain repair records and warranties</li>
+                                <li>Improve our website and customer experience</li>
+                                <li>Respond to queries or complaints</li>
+                        </li>
+                    </ul>
+                    We do not sell, rent, or trade your personal information to third parties.
+                </div>
+                 <div class="col-12">
+                    <h2>3. Data Protection</h2>
+                    <p>We follow industry-standard practices to protect your data:</p>
+                    <ul>
+                        <li>Information is stored securely and accessible only to authorized staff</li>
+                        <li>We never store sensitive payment information like card numbers or CVVs</li>
+                        <li>Your data is only retained as long as necessary for service or legal purposes</li>
+                      </ul>  
+                </div>
+                 <div class="col-12">
+                    <h2>4. Cookies and Website Tracking</h2>
+                    <p>Our website may use cookies to collect basic usage information such as:</p>
+                    <ul>
+                        <li>Pages viewed</li>
+                        <li>Time spent on the site</li>
+                        <li>Device/browser type</li>
+                      </ul>  
+                      This helps us enhance website performance and user experience. You can disable cookies through your browser settings if you prefer.
+                </div>
+                 <div class="col-12">
+                    <h2>5. Third-Party Services</h2>
+                   <p>We may use trusted third-party tools (such as Google Analytics or payment gateways). These services may collect data as per their own privacy policies, which are independent of MobiHotspot.</p> 
+                </div>
+                 <div class="col-12">
+                    <h2>6. Your Rights</h2>
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Access the personal data we hold about you
+                                <li>Request corrections to inaccurate or incomplete information</li>
+                                <li>Ask us to delete your personal data (subject to legal or operational requirements)</li>
+                                <li>Withdraw consent for non-essential communications</li>
+                        </li>
+                       
+                    </ul>
+                     <p>To exercise these rights, contact us using the information below.</p> 
+                </div>
+                <div class="col-12">
+                    <h2>7. Children’s Privacy</h2>
+                     <p>Our services are not intended for individuals under the age of 13. We do not knowingly collect personal data from minors.</p>
+                  
+                </div>
+                 <div class="col-12">
+                    <h2>8. Policy Updates</h2>
+                      <p>This policy may be updated from time to time. Any changes will be posted here with an updated effective date.</p>
+                     <a href="" class="btn btncsscolor mt-3">Contact</a>
+                    </div>
+                
+            </div>
+        </div>
+    </section>
+<!-- css -->
+ <style>
+    .tc li{
+        list-style: disc;
+
+    }
+    .tc ul{
+        padding-left: 1rem;
+    }
+    .tc{
+        line-height: 2;
+    }
+ </style>
+ <!-- footer -->
+    <footer class="bg-warning-subtle pt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3  mb-5 mb-xl-0">
+                    <img onclick="location.href='index.html'" src="web//mhsimages/mobihotspotlogo.png" class="w-50 clickable" alt=""><br>
+                    <span>Mobihotspot is your one-stop solution for mobile, laptop, and tablet repairs. We offer fast,
+                        reliable, and affordable services with pickup & doorstep repair options.</span>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-6">
+                    <h3>Quick Links</h3>
+                    <ul>
+                          <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="quote.html">Get Quote</a></li>
+                         <!-- <li><a href="">Our Training</a></li> -->
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-6 mt-5 mt-sm-0">
+                    <h3>More Info</h3>
+                    <ul>
+                        <li><a href="tandc.html">Terms & conditions</a></li>
+                        <li><a href="review.html">Reviews</a></li>
+                        <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                        <li><p href="#" onclick="cdForm()">Complaints</p></li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-md-4  mt-5 mt-md-0">
+                    <h3 class="">Contact Us</h3>
+                    <ul>
+                        <li onclick="location.href=''" class="clickable"><i class="fa-solid fa-location-dot" ></i> Shop No.1, Subway, Near Modi Tower, Nehru Place New Delhi-110019</li>
+                        <li onclick="location.href='mailto:connect@mobihotspot.com'" class="clickable"><i class="fa-solid fa-envelope"></i> connect@mobihotspot.com</li>
+                        <li onclick="location.href='tel:+919599668020'" class="clickable"><i class="fa-solid fa-phone"></i> +91-9599668020</li>
+                        <div class="mt-3">
+                              <i class="fa-brands fa-facebook clickable" onclick="location.href='//www.facebook.com/share/14N41z8pzCB/'" style="  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px; border-radius: 10px; color: blue; background: #fff; padding: 0.25rem; font-size: 2rem;"></i>
+                        <i class=" ms-3 fa-brands fa-instagram clickable" onclick="location.href='//www.instagram.com/mobihotspot1/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#'"  style="  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px; border-radius: 10px;color: #fff; background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); padding: 0.25rem; font-size: 2rem;" ></i>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5 py-3" style="background-color: #000;">
+            <a href="https://tssgtech.com/" class="text-white">
+                <p>Copyright © 2025 All Rights Reserved | Designed By Tssg-Tech</p>
+            </a>
+        </div>
+    </footer>
+    <!-- complaint / feedback -->
+    <section class="CDiv "  >
+        <div class="Compdiv">
+            <div class="compinnerdiv">
+                <div class="text-end ">
+                <i class="fa-solid fa-xmark closeCDform "></i>
+                </div>
+                <h5>Feedback / Complaint</h5>
+                <p>Let Us Know Your Valuable Feedback / Complaint</p>
+                <form action="">
+                    <input type="text" placeholder="Name" name="" id="">
+                    <input type="email" placeholder="Email" name="" id="">
+                    <input type="tel" placeholder="Phone Number" name="" id="">
+                    <textarea name="" placeholder="Complaint / Comments" id=""></textarea>
+                    <div>
+                         <a href="" class="btn btncsscolor mt-3">Submit</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+     </section>
+    <!-- aos animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+        integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="web/js/script.js"></script>
+    <!-- slick -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"
+        integrity="sha512-HGOnQO9+SP1V92SrtZfjqxxtLmVzqZpjFFekvzZVWoiASSQgSr4cw9Kqd2+l8Llp4Gm0G8GIFJ4ddwZilcdb8A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="text/javascript">
+        $('.autoplay').slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            responsive: [
+                {
+                    breakpoint: 768, // screens less than or equal to 1024px
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 1
+                    }
+                },
+                {
+                    breakpoint: 480, // screens less than or equal to 1024px
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 1
+                    }
+                }
+
+            ]
+        });
+    </script>
+</body>
+
+</html>

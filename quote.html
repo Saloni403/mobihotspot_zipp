@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobiHotspot</title>
+    <link rel="icon" type="image/png" href="web/mhsimages/mobihotspotlogo.png">
+     <!-- aos animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- slick  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css"
+        integrity="sha512-yHknP1/AwR+yx26cB1y0cjvQUMvEa2PFzt1c9LlS4pRQ5NOTZFWbhBig+X9G9eYW/8m0/4OXNx8pxJ6z57x0dw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css"
+        integrity="sha512-17EgCFERpgZKcm0j0fEq1YCJuyAWdz9KUtv1EjVuaOz8pDnh/0nZxmU6BBXwaaxqoi9PQXnRWqlcDB027hgv9A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="web/css/style.css">
+</head>
+<body>
+         <!-- top nav bar -->
+    <section class=" topnav py-3 d-lg-block d-none">
+        <div class="container">
+            <div class="row d-flex align-items-center justify-content-between">
+                <div class="col-5">
+                    <div class="d-flex align-items-center ">
+                        <p class="borderright pe-3"><i class="fa-solid fa-location-dot"></i> Delhi</p>
+                        <p class="ps-3 borderleft">Nehru Place</p>
+                    </div>
+                </div>
+                <div class="col-7">
+                    <div class="d-flex align-items-center justify-content-end">
+                        <p class="pe-3 borderright clickable" onclick="location.href='mailto:connect@mobihotspot.com'"><i class="fa-solid fa-envelope"></i> connect@mobihotspot.com</p>
+                        <p class="ps-3 borderleft clickable" onclick="location.href='tel:+919599668020'"><i class="fa-solid fa-phone"></i> +91-95996 68020</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- nav bar -->
+    <section class="mainnavbar py-sm-3 py-2">
+        <div class="container">
+            <div class="row d-flex align-items-center justify-content-between">
+                <div class="col-lg-2 col-sm-4 col-6">
+                    <img onclick="location.href='index.html'" src="web//mhsimages/mobihotspotlogo.png" class="img-fluid clickable" alt="">
+                </div>
+                <div class="col-8 d-lg-block d-none">
+                    <ul class="d-flex align-items-center justify-content-evenly">
+                         <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="quote.html">Get Quote</a></li>
+                         <!-- <li><a href="">Our Training</a></li> -->
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-6 text-end ">
+                    <i class="menubar fa-solid fa-bars-staggered me-3  d-lg-none"></i>
+                    <a href="contact.html" class="btn btncsscolor">Contact</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu d-lg-none">
+        <div>
+            <i class="fa-solid fa-xmark closing"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="quote.html">Get Quote</a></li>
+                <!-- <li><a href="">Our Training</a></li> -->
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </section>
+    <!-- social media icons -->
+    <div class="icons">
+        <div class="Wicon" onclick="location.href='//wa.me/+919599668020'">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Whatsapp</span>
+        </div>
+        <div class="Cicon" onclick="location.href='tel:+919599668020'">
+            <i class="fa-solid fa-phone"></i>
+            <span>Call</span>
+        </div>
+    </div>
+
+    <!-- banner -->
+    <section class="topbanner overflow-hidden">
+        <div class="topbannerdiv">
+            <div  data-aos="zoom-in">
+                
+                <h1>Get Quote</h1>
+                <p>Reliable Phone Repair Services, Guaranteed to Meet Expectations</p>
+               
+            </div>
+        </div>
+    </section>
+
+<!-- device brand -->
+    <section class=" py-5 overflow-hidden" style="background-color: skyblue;">
+        <div class="container">
+              <div class=" text-center " data-aos="zoom-in">
+                <h1 class="text-white">List Of Device Brand</h1>
+            </div>
+            <div class="row  autoplay1">
+               
+                <div class="col-xl-2 col-lg-3 col-md-4 col-6 " onclick="location.href='iphonemodel.html'">
+                    <div class="DevBr p-2">
+                        <img src="web/images/quoteimg/BN1.webp" class="" alt="">
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3 col-md-4 col-6 " onclick="cdForm1()">
+                    <div class="DevBr p-2">
+                        <img src="web/images/quoteimg/BN2.jpg" class="" alt="">
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3 col-md-4 col-6 " onclick="cdForm1()">
+                    <div class="DevBr p-2">
+                        <img src="web/images/quoteimg/bn3.jpeg" class="" alt="">
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3 col-md-4 col-6 " onclick="cdForm1()">
+                    <div class="DevBr p-2">
+                        <img src="web/images/quoteimg/BN4.png" class="" alt="">
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3 col-md-4 col-6 " onclick="cdForm1()">
+                    <div class="DevBr p-2">
+                        <img src="web/images/quoteimg/BN5.jpg" class="" alt="">
+                    </div>
+                </div>
+                <div class="col-xl-2 col-lg-3 col-md-4 col-6 " onclick="cdForm1()">
+                    <div class="DevBr p-2">
+                        <img src="web/images/quoteimg/BN6.webp" class="" alt="">
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+      <!-- book your repair now -->
+   <section class="byrn my-5">
+        <div class="container">
+            <div class="row " id="row1">
+                <div class="col-md-4" onclick="showdes()">
+                    <p>Doorstep Solutions</p>
+                </div>
+                <div class="col-md-4" onclick="showdes()">
+                    <p>Pickup & Delivery</p>
+                </div>
+                <div class="col-md-4" onclick="showdes()">
+                    <p>Walk-In (Office Visit)</p>
+                </div>
+
+            </div>
+            <div class="row py-5 ps-lg-4 description">
+                <div class="col-lg-6 d-flex align-items-center justify-content-center">
+                    <div>
+                        <h2>Hassle-Free Mobile Repairs at Your Doorstep!</h2>
+                        <p id="subh">Fast, Reliable & Affordable Solutions for All Smartphones & Laptops</p>
+                        <div class="d-flex align-items-center justify-content-start mb-3">
+                            <div class="">
+                                <i class="fa-solid fa-calendar-days"></i>
+                            </div>
+                            <div class="d-flex align-items-start flex-column justify-content-center">
+                                <h5 id="h51">Book an Appointment</h5>
+                                <p class="mb-0 p1">Share your device issue & choose a convenient time.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-start mb-3">
+                            <div class="">
+                                <i class="fa-solid fa-screwdriver "></i>
+                            </div>
+                            <div class="d-flex align-items-start flex-column justify-content-center">
+                                <h5 id="h52">On-Site Repair</h5>
+                                <p class="mb-0 p2">Our expert technician arrives at your location & fixes your device.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-start mb-3">
+                            <div class="">
+                                <i class="fa-brands fa-paypal "></i>
+                            </div>
+                            <div class="d-flex align-items-start flex-column justify-content-center">
+                                <h5 id="h53">Secure Payment</h5>
+                                <p class="mb-0 p3">Pay after service via cash, card, or UPI.</p>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btncsscolor w-50 clickable hassbtn" onclick="location.href='contact.html'"><i class="fa-solid fa-phone"></i> Book Your Repair Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0 text-center descimg">
+                    <img src="web/images/feature-1.png"  class="w-75"
+                        style="box-shadow: rgba(0, 0, 0, 1) 15px -15px 1.6px; border-radius: 10px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+     <!-- Get the Best Smartphone Deals -->
+    <section class="franda mt-5 overflow-hidden clickable" onclick="location.href='contact.html'">
+        <div class="frandadiv" >
+            <div  data-aos="zoom-in">
+                <h1>Get the Best Smartphone Deals</h1>
+                <p>Looking for the latest smartphones at the best prices? MobiHotspot.com brings you unbeatable offers on top brands
+like Apple, Samsung, Vivo, OnePlus, and more! Whether you’re upgrading your device or buying in bulk,
+we provide competitive pricing and fast delivery.</p>
+               <a href="contact.html" class="btn btncsscolor"><i class="fa-solid fa-phone"></i> Book Your Repair Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faults -->
+     <section class="my-5 overflow-hidden">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-12 text-center" data-aos="zoom-in">
+            <h1>List Of Problems / Faults</h1>
+          </div>
+          <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+            <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/F1.png" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Screen Broken</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+              <button>Get Quote</button>
+            </div>
+          </div>
+          <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+             <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/F2.jpg" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Touch & Display</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+              <button>Get Quote</button>
+            </div>
+          </div>
+           <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+             <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/F3.jpg" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Battery</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+               <button>Get Quote</button>
+            </div>
+          </div>
+           <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+             <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/F4.png" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Charging</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+               <button>Get Quote</button>
+            </div>
+          </div>
+          
+           <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+            <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/speakermic.jpg" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Speaker / Mic</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+              <button>Get Quote</button>
+            </div>
+          </div>
+          <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+             <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/backglass.png" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Back Glass</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+              <button>Get Quote</button>
+            </div>
+          </div>
+           <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+             <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/backpanel.jpg" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Backpanel</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+               <button>Get Quote</button>
+            </div>
+          </div>
+           <div class="col-xxl-3 col-lg-4 col-md-6 clickable" onclick="cdForm1()">
+             <div class=" p-2 d-flex align-items-center justify-content-between border">
+              <div class="d-flex">
+              <img src="web/images/quoteimg/diagnosis.png" width="50" class="me-2" alt="" />
+              <div class="faaultnew">
+                <h6>Diagnosis</h6>
+                <small>Solution type : Doorstep</small><br>
+                <small>Warranty : Upto Six Months</small>
+              </div>
+              </div>
+               <button>Get Quote</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- how we work -->
+    <section class="hww">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 text-center ">
+                    <h1>How We Work?</h1>
+                    <p style="font-weight: 600;">Depending your situation we give you three options to choose for your
+                        smartphone, tablet or laptop solution.</p>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-sm-6 text-center clickable" onclick="location.href='contact.html'">
+                    <div class="cardbody">
+                        <div class="imgdiv">
+                            <img src="web/images/hww1.png" alt="">
+                        </div>
+                        <h3>Book a Service</h3>
+                        <p>Share your device issue, and we’ll arrange a pickup or doorstep repair. Our experts diagnose,
+                            fix, and return it safely, ensuring a hassle-free experience.</p>
+                        <a href="contact.html" class="btn btncsscolor w-50">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-sm-6 text-center clickable" onclick="location.href='contact.html'">
+                    <div class="cardbody">
+                        <div class="imgdiv">
+                            <img src="web/images/hww2.png" alt="">
+                        </div>
+                        <h3>Expert Repair</h3>
+                        <p>Our skilled technicians thoroughly diagnose your device, ensuring precise repairs using
+                            high-quality parts for durability, performance, and reliability.</p>
+                        <a href="contact.html" class="btn btncsscolor w-50">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-sm-6 text-center clickable" onclick="location.href='contact.html'">
+                    <div class="cardbody">
+                        <div class="imgdiv">
+                            <img src="web/images/hww3.png" alt="">
+                        </div>
+                        <h3>Quality Check</h3>
+                        <p>Your device undergoes thorough testing to ensure optimal performance before being safely
+                            delivered back to you in perfect working condition.</p>
+                        <a href="contact.html" class="btn btncsscolor w-50">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-sm-6 text-center clickable" onclick="location.href='contact.html'">
+                    <div class="cardbody">
+                        <div class="imgdiv">
+                            <img src="web/images/hww4.png" alt="">
+                        </div>
+                        <h3>Secure Payment</h3>
+                        <p>Make secure payments easily after your repair is completed. Pay via cash, card, or UPI for a
+                            seamless and hassle-free experience with MobiHotspot.</p>
+                        <a href="contact.html" class="btn btncsscolor w-50">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+
+       <!-- what our client says -->
+    <section class="wocs my-5 overflow-hidden">
+        <div class="container">
+            <div class=" text-center " data-aos="zoom-in">
+                <h1>What Our Client says?</h1>
+                <p style="font-weight: 600;">We take pride in delivering top-quality repairs and exceptional
+                    customer service. Our clients
+                    trust us for fast, reliable,and hassle-free mobile and laptop repair solutions.</p>
+            </div>
+            <div class="row autoplay mt-5">
+
+                <div class="col-3 px-3">
+                    <div class="card c1">
+                        <img src="web/images/wocs1.jpg" width="50px" height="50px" alt="">
+                        <h6>Sumit Pal</h6>
+                        <p>Exceptional Services!</p>
+                    </div>
+                </div>
+                <div class="col-3 px-3">
+                    <div class="card c2">
+                        <img src="web/images/wocs1.jpg" width="50px" height="50px" alt="">
+                        <h6>Rahul Mehta</h6>
+                        <p>Highly Recommended!</p>
+                    </div>
+                </div>
+                <div class="col-3 px-3">
+                    <div class="card c3">
+                        <img src="web/images/wocs1.jpg" width="50px" height="50px" alt="">
+                        <h6>Pinky Soni</h6>
+                        <p>Reliable & Affordable Services!</p>
+                    </div>
+                </div>
+                <div class="col-3 px-3">
+                    <div class="card c4">
+                        <img src="web/images/wocs1.jpg" width="50px" height="50px" alt="">
+                        <h6>Versha Tyagi</h6>
+                        <p>Good Services!</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+     <footer class="bg-warning-subtle pt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3  mb-5 mb-xl-0">
+                    <img onclick="location.href='index.html'" src="web//mhsimages/mobihotspotlogo.png" class="w-50 clickable" alt=""><br>
+                    <span>Mobihotspot is your one-stop solution for mobile, laptop, and tablet repairs. We offer fast,
+                        reliable, and affordable services with pickup & doorstep repair options.</span>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-6">
+                    <h3>Quick Links</h3>
+                    <ul>
+                          <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="quote.html">Get Quote</a></li>
+                         <!-- <li><a href="">Our Training</a></li> -->
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-6 mt-5 mt-sm-0">
+                    <h3>More Info</h3>
+                    <ul>
+                        <li><a href="tandc.html">Terms & conditions</a></li>
+                        <li><a href="review.html">Reviews</a></li>
+                        <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                        <li><p href="#" onclick="cdForm()">Complaints</p></li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-md-4  mt-5 mt-md-0">
+                    <h3 class="">Contact Us</h3>
+                    <ul>
+                        <li onclick="location.href=''" class="clickable"><i class="fa-solid fa-location-dot" ></i> Shop No.1, Subway, Near Modi Tower, Nehru Place New Delhi-110019</li>
+                        <li onclick="location.href='mailto:connect@mobihotspot.com'" class="clickable"><i class="fa-solid fa-envelope"></i> connect@mobihotspot.com</li>
+                        <li onclick="location.href='tel:+919599668020'" class="clickable"><i class="fa-solid fa-phone"></i> +91-9599668020</li>
+                        <div class="mt-3">
+                              <i class="fa-brands fa-facebook clickable" onclick="location.href='//www.facebook.com/share/14N41z8pzCB/'" style="  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px; border-radius: 10px; color: blue; background: #fff; padding: 0.25rem; font-size: 2rem;"></i>
+                        <i class=" ms-3 fa-brands fa-instagram clickable" onclick="location.href='//www.instagram.com/mobihotspot1/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#'"  style="  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px; border-radius: 10px;color: #fff; background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); padding: 0.25rem; font-size: 2rem;" ></i>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5 py-3" style="background-color: #000;">
+            <a href="https://tssgtech.com/" class="text-white">
+                <p>Copyright © 2025 All Rights Reserved | Designed By Tssg-Tech</p>
+            </a>
+        </div>
+    </footer>
+    <!-- complaint / feedback -->
+     <section class="CDiv "  >
+        <div class="Compdiv">
+            <div class="compinnerdiv">
+                <div class="text-end ">
+                <i class="fa-solid fa-xmark closeCDform "></i>
+                </div>
+                <h5>Feedback / Complaint</h5>
+                <p>Let Us Know Your Valuable Feedback / Complaint</p>
+                <form action="">
+                    <input type="text" placeholder="Name" name="" id="">
+                    <input type="email" placeholder="Email" name="" id="">
+                    <input type="tel" placeholder="Phone Number" name="" id="">
+                    <textarea name="" placeholder="Complaint / Comments" id=""></textarea>
+                    <div>
+                         <a href="" class="btn btncsscolor mt-3">Submit</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+     </section>
+
+     <!-- Booking -->
+    <section class="CDiv1"  >
+        <div class="Compdiv">
+            <div class="compinnerdiv">
+                <div class="text-end ">
+                <i class="fa-solid fa-xmark closeCDform1"></i>
+                </div>
+                <h5>Verify your mobile no.</h5>
+                <small>You will receive an OPT on this No.</small>
+               <form action="" class="mt-3">
+                    <input type="text" name="" placeholder="Enter Name*" id="">
+                    <input type="tel" placeholder="Enter 10 digits mobile no.">
+                    <input type="text" placeholder="Enter OTP">
+                    <input type="text" placeholder="Address">
+
+                    <div class="text-center">
+                     <a href="" class="btn btncsscolor w-50">Submit</a>
+                     </div>
+                </form>
+            </div>
+        </div>
+     </section>
+      <!-- aos animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+        integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+  AOS.init();
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="web/js/script.js"></script>
+    <!-- slick -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"
+        integrity="sha512-HGOnQO9+SP1V92SrtZfjqxxtLmVzqZpjFFekvzZVWoiASSQgSr4cw9Kqd2+l8Llp4Gm0G8GIFJ4ddwZilcdb8A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="text/javascript">
+        $('.autoplay').slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            responsive: [
+                {
+                    breakpoint: 768, // screens less than or equal to 1024px
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 1
+                    }
+                },
+                {
+                    breakpoint: 480, // screens less than or equal to 1024px
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 1
+                    }
+                }
+
+            ]
+        });
+ $('.autoplay1').slick({
+            slidesToShow: 5,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            responsive: [
+                {
+                    breakpoint: 768, // screens less than or equal to 1024px
+                    settings: {
+                        slidesToShow: 3,
+                        slidesToScroll: 1
+                    }
+                },
+                {
+                    breakpoint: 480, // screens less than or equal to 1024px
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 1
+                    }
+                }
+
+            ]
+        });
+
+       
+    </script>
+</body>
+</html>
